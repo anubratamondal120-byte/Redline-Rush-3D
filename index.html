@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3d car race</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game"></div>
+<div id="hud">
+  <div>Score <b id="score">0</b></div>
+  <div>Level <b id="level">1</b></div>
+  <div>Best <b id="best">0</b></div>
+  <button id="music">Music on</button>
+  <button id="pause">Pause</button>
+</div>
+<div id="toast"></div>
+<div id="dash"><b id="speed">0</b> km/h <span>Gear <b id="gear">1</b></span></div>
+<div id="controls">
+  <div><button id="left" aria-label="Steer left">◀</button><button id="right" aria-label="Steer right">▶</button></div>
+  <div><button id="engine">Start engine (Enter)</button><button id="down">Gear − (Q)</button><button id="up">Gear + (E)</button></div>
+  <div><button id="brake">Brake</button><button id="gas">Gas</button></div>
+</div>
+<div id="menu" class="screen">
+  <h1>Redline Rush</h1>
+  <p>Start the engine, hold gas and shift up. Dodge the oncoming traffic across 10 levels.</p>
+  <p>← → steer, ↑ gas, ↓ brake, E / Q gears, Enter engine, P pause</p>
+  <button id="play">Start race</button>
+</div>
+<div id="over" class="screen hidden">
+  <h1 id="overTitle">Crashed</h1>
+  <p id="result"></p>
+  <button id="restart">Restart race</button>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
